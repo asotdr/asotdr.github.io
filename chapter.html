@@ -20,6 +20,24 @@
     <div id="content">Loading…</div>
     <section id="notes" hidden><h2>Footnotes</h2><ol></ol></section>
     <nav id="pager"></nav>
+    <div id="waline"></div>
+<link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css">
+<style>
+  #waline { margin-top:48px; --waline-theme-color:var(--accent); --waline-active-color:var(--accent); }
+</style>
+<script type="module">
+  import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+
+  const chapter = new URLSearchParams(location.search).get('c') || NOVEL.volumes[0].chapters[0].id;
+
+  init({
+    el: '#waline',
+    serverURL: 'https://waline-asotdr-qzqerx2wh-asotdr.vercel.app/',
+    path: '/chapter/' + chapter,
+    dark: 'html[data-theme="dark"]',
+    lang: 'en',
+  });
+</script>
   </article>
 </main>
 <div id="pop" hidden></div>
