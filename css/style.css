@@ -1,5 +1,5 @@
-:root { --bg:#f6f4ef; --panel:#fdfcf9; --text:#1d1c1a; --muted:#6d6a64; --line:#e2ded5; --accent:#855b43; color-scheme:light; }
-:root[data-theme="dark"] { --bg:#121212; --panel:#1b1b1b; --text:#ece9e2; --muted:#9d9990; --line:#2d2c2a; --accent:#d1a88b; color-scheme:dark; }
+:root { --bg:#f4f4f5; --panel:#fcfcfd; --text:#1c1c1f; --muted:#67676e; --line:#e0e0e4; --accent:#6d45b8; color-scheme:light; }
+:root[data-theme="dark"] { --bg:#121212; --panel:#1b1b1d; --text:#ececee; --muted:#9b9ba2; --line:#2d2d31; --accent:#b99cf0; color-scheme:dark; }
 * { box-sizing:border-box; }
 [hidden] { display:none !important; }
 html { scroll-behavior:smooth; }
