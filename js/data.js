@@ -10,7 +10,7 @@ const NOVEL = {
       // id = file name in /chapters (without .html)
       { id: "v1c1", title: "Chapter 1. Victory Party", date: "2026-12-04" },
       { id: "v1c2", title: "Chapter 2. Return", date: "2026-12-12" },
-      { id: "v1c3", title: "Chapter 3. Fennel", date: "2026-12-30" },
+      { id: "v1c3", title: "Chapter 3. Fennel", date: "2026-12-31" },
     ]},
     // { title: "Volume 2", chapters: [] },
   ]
