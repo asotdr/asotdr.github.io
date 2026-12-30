@@ -84,7 +84,7 @@ async function reader() {
     : el('span', { textContent: text, className: cls + ' off' });
   $('#pager').append(
     link(all[i - 1], 'Previous', 'btn'),
-    el('a', { textContent: 'TOC', href: 'index.html#toc' }),
+    el('a', { textContent: 'Table of contents', href: 'index.html#toc' }),
     link(i < 0 ? null : all[i + 1], 'Next', 'btn'));
 }
 
